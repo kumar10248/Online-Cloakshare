@@ -357,7 +357,7 @@ const RedactPDF: React.FC<RedactPDFProps> = ({ isOpen, onClose }) => {
             {/* Header */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-white/5">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-gray-700 to-gray-900 flex items-center justify-center border border-white/10 shadow-inner">
+                <div className="w-10 h-10 rounded-xl bg-amber-500 flex items-center justify-center border border-white/10 shadow-inner">
                   <FontAwesomeIcon icon={faEraser as IconProp} className="text-gray-300 text-lg" />
                 </div>
                 <div>
@@ -380,7 +380,7 @@ const RedactPDF: React.FC<RedactPDFProps> = ({ isOpen, onClose }) => {
                 <div className="flex-1 flex items-center justify-center p-8">
                   <div 
                     className={`w-full max-w-lg border-2 border-dashed rounded-3xl p-12 text-center transition-all duration-300 ${
-                      isDragOver ? 'border-gray-400 bg-gray-500/10 scale-105' : 'border-white/10 bg-white/[0.02] hover:border-gray-500/50 hover:bg-white/[0.04]'
+                      isDragOver ? 'border-amber-400 bg-gray-500/10 scale-105' : 'border-amber-500/10 bg-white/[0.02] hover:border-amber-500/50 hover:bg-white/[0.04]'
                     }`}
                     onDragOver={handleDragOver}
                     onDragLeave={handleDragLeave}
@@ -399,7 +399,7 @@ const RedactPDF: React.FC<RedactPDFProps> = ({ isOpen, onClose }) => {
                       {isLoading ? (
                         <FontAwesomeIcon icon={faSpinner as IconProp} className="text-4xl text-gray-400 animate-spin" />
                       ) : (
-                        <FontAwesomeIcon icon={faFileUpload as IconProp} className="text-4xl text-gray-400" />
+                        <FontAwesomeIcon icon={faFileUpload as IconProp} className="text-4xl text-amber-500" />
                       )}
                     </div>
                     

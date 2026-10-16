@@ -485,7 +485,7 @@ const SignPDF: React.FC<SignPDFProps> = ({ isOpen, onClose }) => {
             {/* Header */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-white/5">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-yellow-600 to-fuchsia-600 flex items-center justify-center shadow-lg shadow-yellow-500/20">
+                <div className="w-10 h-10 rounded-xl bg-amber-500 flex items-center justify-center shadow-lg shadow-yellow-500/20">
                   <FontAwesomeIcon icon={faPenNib as IconProp} className="text-white text-lg" />
                 </div>
                 <div>
