@@ -15,7 +15,7 @@ const app = express();
 const server = http.createServer(app);
 
 app.use(cors({
-  origin: ["http://localhost:5173", "https://cloakshare.devashish.top", "https://cloakshare.vercel.app"],
+  origin: process.env.CLIENT_URL,
   methods: ["GET", "POST"],
   credentials: true
 }));
